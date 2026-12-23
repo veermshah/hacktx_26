@@ -2,6 +2,10 @@
 
 **Meta track, 3rd place at HackTX 2026.**
 
+[![Tina, a small robot in a black hat, hosts a paper cut-out game show](docs/film-preview.webp)](https://www.veermshah.com/projects/destina/#film)
+
+[Watch the film with sound](https://www.veermshah.com/projects/destina/#film) (0:45).
+
 Destina is an AI party game for a table of friends. Tina, a tabletop robot, listens to the room and suggests challenges built around what the group has in common and around whoever has been quiet. A Game Master in an Apple Vision Pro approves each pick. Players join from their phones by scanning Tina's QR code, and they open challenges by tapping NFC "relic" chips. Scores, player badges and keepsakes live on Solana devnet.
 
 This is a fork of [Dhivyeshp/hacktx_26](https://github.com/Dhivyeshp/hacktx_26). The original project README starts [below](#destina-with-tina).
